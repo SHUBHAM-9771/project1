@@ -1,0 +1,47 @@
+* {
+    font-size: large;
+    margin-left: 30px;
+    margin-right: 30px;
+    text-align: justify;
+}
+
+#t1 {
+    text-decoration: underline;
+    font-size: 40px;
+}
+
+p ,ul ,ol {
+    color: #858585;
+    text-align: justify;
+}
+
+fieldset {
+    border-radius: 10px;
+}
+
+.t2 {
+    background-color: #dad7d7;
+}
+
+pre {
+    color: blue;
+}
+
+#t3 {
+    background-color: #dad7d7;
+}
+
+.table {
+    margin-left: 40%;
+}
+
+.table1 {
+    margin-left: 20%;
+}
+.highlight {
+    font-weight: bolder;
+    margin: 0;
+    padding: 0;
+    color: #000;
+}
+
